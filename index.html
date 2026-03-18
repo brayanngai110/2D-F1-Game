@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2D F1 Track Racer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <div>
+        <h1>2D F1 Track Racer</h1>
+        <p>Use Arrow keys or WASD to drive. Hold SHIFT to boost on straightaways.</p>
+      </div>
+      <div class="track-switch">
+        <label>
+          Track:
+          <select id="trackSelect" aria-label="Select track">
+            <option value="classic">Classic Circuit</option>
+            <option value="stadium">Stadium Lap</option>
+            <option value="super">Super Flow</option>
+          </select>
+        </label>
+      </div>
+    </header>
+
+    <div class="game-board">
+      <canvas id="gameCanvas" width="1200" height="700"></canvas>
+    </div>
+    <div class="hud" id="hud">
+      <div><strong>Speed</strong>: <span id="speed">0.0</span> km/h</div>
+      <div><strong>Lap</strong>: <span id="lap">1</span>/<span id="lapTarget">3</span></div>
+      <div><strong>Sector</strong>: <span id="sector">1</span></div>
+      <div><strong>Time</strong>: <span id="time">0:00.00</span></div>
+      <div><strong>Best</strong>: <span id="best">--:--.--</span></div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
